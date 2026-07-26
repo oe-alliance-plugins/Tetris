@@ -29,7 +29,7 @@
 # skinned from MMark
 
 from Plugins.Plugin import PluginDescriptor
-from . import Tetris
+from . import _, Tetris
 
 
 def main(session, **kwargs):

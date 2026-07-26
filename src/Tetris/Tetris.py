@@ -9,6 +9,7 @@ from Components.Sources.CanvasSource import CanvasSource
 from Screens.Screen import Screen
 from random import shuffle
 from os import system
+from . import _
 VERSION = "7.1r0"
 
 
@@ -275,9 +276,9 @@ class Board(Screen):
 
 		self["canvas"] = CanvasSource()
 		self["preview"] = CanvasSource()
-		self["previewtext"] = Label("Next Block:")
-		self["key_red"] = Label("Exit")
-		self["key_green"] = Label("Tetris Start")
+		self["previewtext"] = Label(_("Next Block:"))
+		self["key_red"] = Label(_("Exit"))
+		self["key_green"] = Label(_("Tetris Start"))
 		self["state"] = Label()
 		self["lines"] = Label()
 		self["level"] = Label()
@@ -289,9 +290,9 @@ class Board(Screen):
 		self.board = TetrisBoard(self["canvas"])
 		self.preview = PreviewBoard(self["preview"])
 		# edit lululla
-		self["lines"].setText("Lines: 0")
-		self["level"].setText("Level: 0")
-		self["points"].setText("Points: 0")
+		self["lines"].setText(_("Lines: %d") % 0)
+		self["level"].setText(_("Level: %d") % 0)
+		self["points"].setText(_("Points: %d") % 0)
 		# end edit
 		self.tetrominos = ["I", "J", "L", "O", "S", "T", "Z"]
 		shuffle(self.tetrominos)
@@ -303,9 +304,9 @@ class Board(Screen):
 		self.preview.drawBoard(previewPiece.shape[0])
 
 	def eventLoop(self, state):
-		self["lines"].setText("Lines: %d" % self.board.lines)
-		self["level"].setText("Level: %d" % (self.board.level + 1))
-		self["points"].setText("Points: %d" % (self.board.points))
+		self["lines"].setText(_("Lines: %d") % self.board.lines)
+		self["level"].setText(_("Level: %d") % (self.board.level + 1))
+		self["points"].setText(_("Points: %d") % (self.board.points))
 		if not state:
 			self.gameOver()
 		else:
@@ -320,7 +321,7 @@ class Board(Screen):
 
 	def gameOver(self):
 		self.updatePreview(" ")
-		self["state"].setText("Game Over")
+		self["state"].setText(_("Game Over"))
 		self.stopped = True
 
 	def cancel(self):
