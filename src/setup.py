@@ -3,7 +3,7 @@ import setup_translate
 
 pkg = 'Extensions.Tetris'
 setup(name='enigma2-plugin-extensions-tetris',
-       version='3.0',
+       version='7.1.2',
        description='Tetris-Clone HD/FHD modded by Lululla',
        package_dir={pkg: 'Tetris'},
        packages=[pkg],

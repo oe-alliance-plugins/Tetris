@@ -4,7 +4,7 @@ import gettext
 from Components.Language import language
 from Tools.Directories import resolveFilename, SCOPE_PLUGINS
 
-__version__ = "7.1.1"
+__version__ = "7.1.2"
 
 PluginLanguageDomain = "Tetris"
 PluginLanguagePath = "Extensions/Tetris/locale"

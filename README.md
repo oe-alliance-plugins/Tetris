@@ -2,7 +2,7 @@
 
 # <p align="center">Tetris Plugin for Enigma2 (E²) ![GitHub repo size](https://img.shields.io/github/repo-size/oe-alliance-plugins/Tetris.svg)</p>
 
-**Tetris-Clone HD/FHD modded by Lululla**
+**Tetris-Clone FHD/wqhd modded by Lululla**
 
 
 ## Github status
