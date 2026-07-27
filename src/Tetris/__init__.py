@@ -11,17 +11,17 @@ PluginLanguagePath = "Extensions/Tetris/locale"
 
 
 def localeInit():
-    if PluginLanguageDomain and PluginLanguagePath:
-        gettext.bindtextdomain(PluginLanguageDomain, resolveFilename(SCOPE_PLUGINS, PluginLanguagePath))
+	if PluginLanguageDomain and PluginLanguagePath:
+		gettext.bindtextdomain(PluginLanguageDomain, resolveFilename(SCOPE_PLUGINS, PluginLanguagePath))
 
 
 def _(txt):
-    translated = gettext.dgettext(PluginLanguageDomain, txt)
-    if translated:
-        return translated
-    else:
-        print("[%s] fallback to default translation for %s" % (PluginLanguageDomain, txt))
-        return gettext.gettext(txt)
+	translated = gettext.dgettext(PluginLanguageDomain, txt)
+	if translated:
+		return translated
+	else:
+		print("[%s] fallback to default translation for %s" % (PluginLanguageDomain, txt))
+		return gettext.gettext(txt)
 
 
 localeInit()
